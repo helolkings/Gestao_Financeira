@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "shadcn-vue": "^2.4.3"
+  },
+  "_npx": {
+    "packages": [
+      "shadcn-vue@latest"
+    ]
+  }
+}
